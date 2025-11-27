@@ -1,0 +1,9 @@
+{
+  "name": "DaLeMe - 搭了么",
+  "description": "A simplified, community-driven social companion finder inspired by Xiaohongshu. Find your hiking buddy, food partner, or sports team.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera",
+    "microphone"
+  ]
+}
